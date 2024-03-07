@@ -88,4 +88,32 @@ echo "<your_password>" > password.txt
 ```bash
 cat password.txt
 ```
+<br />
+
+### Access the container 
+This acts like a normal terminal so normal commands work e.g. `cd`, `ls` etc.
+```bash
+docker-compose exec <container-name> sh
+exit
+```
+<sub>*My conatiner name is 'server-server-1'*</sub>
+
+
+
+<br />
+
+### Access the postgres container 
+This allows you to directly query the postgres database 
+```bash
+docker-compose exec db bash
+psql -U postgres -d postgres
+SELECT version()
+exit
+```
+| Key | Meaning | Example |
+|---|---|---|
+| psql | Access the postsql container | See above |
+| -U | Specify user | -U postgres |
+| -d | database | -d Database |
+| -l | List database | -l |
 
