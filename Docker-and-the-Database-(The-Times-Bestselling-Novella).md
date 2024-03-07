@@ -21,14 +21,35 @@
 
 -----
 
+## Install and Log in to Docker
+
+- Follow the installation steps of Docker.
+- Log in to Docker 
+- Return to the terminal
+
+-----
+
+
 ## How to run the code with Docker
 
-### **Inside `/server`**
+#### **Inside `/server`**
+
+
 > For the initial launch 
 > ```
 > docker-compose up --build
 > ``` 
 
+> For the stopping the server
+> ```
+> CTRL + C
+> ``` 
+
+> For the rebuilding the container
+> ```
+> docker-compose down
+> docker-compose up --build
+> ``` 
 
 
 
