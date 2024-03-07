@@ -17,5 +17,9 @@ touch password.txt
 echo "<your_password>" > password.txt
 ```
 
-You can check the file by typing 
-`cat password.txt`
+**You can check the file by typing:**
+
+```bash
+cat password.txt
+```
+
