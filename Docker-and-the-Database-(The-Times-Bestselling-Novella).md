@@ -7,8 +7,26 @@
 ## Prerequisites
 
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-- Run the command in `/server` 
+- Create the file `password.txt` with a password inside at location `/server/db/password.txt` [See here](#code-to-create-passwordtxt)
+- You need to get the `compose.yaml` file from me.  
 
+> [!CAUTION]
+> Please Please do not upload the `compose.yaml` file to GitHub! <br />
+> It should be in your GitIgnore already but if not please add these lines to git ignore <br />
+> >.gitingnore
+> >```.gitignore
+> >/db
+> >compose.yaml
+> >```
+
+-----
+
+
+
+
+
+
+### Code to create `password.txt`
 **Change <your_password>**
 ```bash
 mkdir db
