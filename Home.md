@@ -3,4 +3,4 @@ Welcome to the DSS wiki!
 > [!TIP]
 > We are all going to die, whats the point in delaying the inevitable 
 
-[How to connect Pull Requests to Issues](https://github.com/Sleepy-Git-User/DSS/wiki/Pull-Requests-and-Connecting-them-to-issues)
+[📋 How to connect Pull Requests to Issues](https://github.com/Sleepy-Git-User/DSS/wiki/Pull-Requests-and-Connecting-them-to-issues)
