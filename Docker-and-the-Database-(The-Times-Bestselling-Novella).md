@@ -51,7 +51,17 @@
 > docker-compose up --build
 > ``` 
 
+-------
 
+## Once it is running
+
+When you use the build command you should see:
+
+#### In Docker Desktop
+<img width="844" alt="image" src="https://github.com/Sleepy-Git-User/DSS/assets/106590637/7a42de5a-0eda-468b-997e-ddee76225059">
+
+#### In the termnial 
+<img width="765" alt="image" src="https://github.com/Sleepy-Git-User/DSS/assets/106590637/58776088-cdf7-453d-8325-901180cf3a22">
 
 
 
