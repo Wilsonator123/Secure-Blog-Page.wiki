@@ -63,11 +63,35 @@ When you use the build command you should see:
 #### In the termnial 
 <img width="765" alt="image" src="https://github.com/Sleepy-Git-User/DSS/assets/106590637/58776088-cdf7-453d-8325-901180cf3a22">
 
+------
+
+## How to alter the databases build
 
 
+<img width="765" alt="image" src="https://github.com/Sleepy-Git-User/DSS/assets/106590637/39022a81-cf63-4802-9d84-412dd96a7981">
+
+This image shows the init.sql where we can put our DDL to be run on launch
+
+#### But why does this work?
+
+Well that due to the `compose.yaml`
+
+>compose.yaml
+>```yaml
+>  db:
+>    ...
+>    volumes:
+>     - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+>     - db-data:/var/lib/postgresql/data
+>```
+We can see that within the volume there is our init.sql is being used somewhere
+
+Before the colon is the location of our file, after the colon is the location that the file is copied too
+
+There is a file called `docker-entrypoint-initdb.d` where we can put our initilisation code 
 
 
-
+<br />
 
 ------
 
