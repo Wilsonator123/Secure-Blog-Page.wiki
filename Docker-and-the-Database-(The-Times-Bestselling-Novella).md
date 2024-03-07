@@ -21,9 +21,26 @@
 
 -----
 
+## How to run the code with Docker
+
+### **Inside `/server`**
+> For the initial launch 
+> ```
+> docker-compose up --build
+> ``` 
 
 
 
+
+
+
+
+
+
+
+------
+
+## Useful Commands
 
 
 ### Code to create `password.txt`
