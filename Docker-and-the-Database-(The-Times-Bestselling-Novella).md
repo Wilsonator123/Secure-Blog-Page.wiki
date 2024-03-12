@@ -8,16 +8,6 @@
 
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - Create the file `password.txt` with a password inside at location `/server/db/password.txt` [See here](#code-to-create-passwordtxt)
-- You need to get the `compose.yaml` file from me.  
-
-> [!CAUTION]
-> Please Please do not upload the `compose.yaml` file to GitHub! <br />
-> It should be in your GitIgnore already but if not please add these lines to git ignore <br />
-> >.gitingnore
-> >```.gitignore
-> >/db
-> >compose.yaml
-> >```
 
 -----
 
@@ -32,7 +22,7 @@
 
 ## How to run the code with Docker
 
-#### **Inside `/server`**
+#### **In the root!**
 
 
 > For the initial launch 
@@ -57,8 +47,8 @@
 
 When you use the build command you should see:
 
-#### In Docker Desktop
-<img width="844" alt="image" src="https://github.com/Sleepy-Git-User/DSS/assets/106590637/7a42de5a-0eda-468b-997e-ddee76225059">
+#### In Docker Desktop -> ## **Note the ports used**
+<img width="844" alt="image" src="https://github.com/Wilsonator123/DSS/assets/106590637/808f4d2e-9c5e-40c6-b5e5-5ea646fd69cc">
 
 #### In the termnial 
 <img width="765" alt="image" src="https://github.com/Sleepy-Git-User/DSS/assets/106590637/58776088-cdf7-453d-8325-901180cf3a22">
