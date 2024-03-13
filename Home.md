@@ -8,3 +8,5 @@ Welcome to the DSS wiki!
 ## [🐳 Docker and the Database (The Times Bestselling Novella)](https://github.com/Sleepy-Git-User/DSS/wiki/Docker-and-the-Database-(The-Times-Bestselling-Novella))
 
 ## [:computer: Wait you are using GitDesktop in 2024](https://github.com/Wilsonator123/DSS/wiki/Wait-you-are-using-GitDesktop-in-2024!)
+
+## [:page_with_curl: So you have a GitBash terminal now what?](https://github.com/Wilsonator123/DSS/wiki/So-you-have-a-GitBash-terminal-now-what%3F)
