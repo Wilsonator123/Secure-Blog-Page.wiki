@@ -94,7 +94,7 @@ There is a file called `docker-entrypoint-initdb.d` where we can put our initili
 mkdir db
 cd db
 touch password.txt 
-echo "<your_password>" > password.txt
+echo -n "<your_password>" > password.txt
 ```
 
 **You can check the file by typing:**
