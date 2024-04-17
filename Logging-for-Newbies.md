@@ -98,3 +98,12 @@ To be discussed!
 
 # Implementation 
 
+We are going to be using winston js (hence the winston gif) which should cover the basic implementation of the gifs 
+However there is lots more manual work that has to be considered including the creation and storage of the logs themselves.
+We need to consider the format of each log line. 
+[W3C](https://www.w3.org/TR/WD-logfile) provides us we a format for log files which we should follow  
+
+![image](https://github.com/Wilsonator123/DSS/assets/106590637/92a31794-5f9b-4406-8912-9a9dfe3fdf8e)  
+
+The image gives a very simplistic example of what a log file may looks at (naturally this is just a demostration and lacks lots of information)
+The log file should follow a standardised format which should be show at the top of the file inside the `#Fields:` tag.  The documentation provides more information on fields and identifiers which are used in the format
