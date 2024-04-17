@@ -98,7 +98,7 @@ To be discussed!
 
 # Implementation 
 
-We are going to be using winston js (hence the winston gif) which should cover the basic implementation of the gifs 
+We are going to be using [winston js](https://github.com/winstonjs/winston) (hence the winston gif) which should cover the basic implementation of the gifs 
 However there is lots more manual work that has to be considered including the creation and storage of the logs themselves.
 We need to consider the format of each log line. 
 [W3C](https://www.w3.org/TR/WD-logfile) provides us we a format for log files which we should follow  
