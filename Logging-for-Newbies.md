@@ -12,6 +12,8 @@ https://github.com/Wilsonator123/DSS/assets/106590637/f68a97f8-5669-442f-abb8-35
 3. What do we log
 4. How do we log affectively
 
+[skip to implementation](#Implementation)
+
 -----
 
 ### What is Logging ?
@@ -89,3 +91,10 @@ To be discussed!
 - [ ] Check logging consistency 
 - [ ] Implement strong access controls to logs
 - [ ] Validate and sanitize all data being written to logs (especially since its a db)
+
+
+
+-------
+
+# Implementation 
+
