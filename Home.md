@@ -10,3 +10,5 @@ Welcome to the DSS wiki!
 ## [💻 Wait you are using GitDesktop in 2024](https://github.com/Wilsonator123/DSS/wiki/Wait-you-are-using-GitDesktop-in-2024!)
 
 ## [📃 So you have a GitBash terminal now what?](https://github.com/Wilsonator123/DSS/wiki/So-you-have-a-GitBash-terminal-now-what%3F)
+
+## [Logging for newbies](https://github.com/Wilsonator123/DSS/wiki/Logging-for-newbies)
