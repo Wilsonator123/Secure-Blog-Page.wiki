@@ -127,6 +127,8 @@ Sources we are interested in are:
 - Errors (Depending on the level of error should be kept)
 - General Info (Probably not important)
 - Server Status (Start-up / Shut down maybe be important)  
+
+
 The information varies on each event type.  
 For HTTP Requests we want:  
 1. Timestamp
