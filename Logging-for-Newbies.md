@@ -107,3 +107,34 @@ We need to consider the format of each log line.
 
 The image gives a very simplistic example of what a log file may looks at (naturally this is just a demostration and lacks lots of information)
 The log file should follow a standardised format which should be show at the top of the file inside the `#Fields:` tag.  The documentation provides more information on fields and identifiers which are used in the format
+
+![image](https://github.com/Wilsonator123/DSS/assets/106590637/55f9e012-452c-4e42-a50f-0d9f60204cfa)
+
+This table answers some of the questions about the operating of the logs.  
+#### Things left to consider are:
+- How are the logs going to be stored? Seperate Files grouped by log type or Databases
+- Where do we store these files/db? Are we storing them in the same place as server or is it standalone 
+- Which sources are we getting logs from?
+- Which events from the source need to be logged?
+- What data from the event are worth storing?
+At this point is important to consider the possible affects of answer these questions. Log too many events with too much data and the logs will become less useful but also could cause perfomance issues and lead to DOS.  
+#### Lets try to answer some of these questions!  
+I think the best way is to hold current log files, which are rotated around every 10mb or every week (if sized not reached), within the current server. When rotations occur, the file is sent to another system where they can be stored for 1 month before being removed 
+The log files can be held within a different system for a better system structure.  
+Sources we are interested in are:  
+- HTTP Requests (These can be filtered further to login requests vs basic page requests)
+- Database Changes (Depending on the action Deletions and Modification high priority vs just getting information)
+- Errors (Depending on the level of error should be kept)
+- General Info (Probably not important)
+- Server Status (Start-up / Shut down maybe be important)  
+The information varies on each event type.  
+For HTTP Requests we want:  
+1. Timestamp
+2. Method used
+3. IP address 
+4. Request Location (User agent)
+5. Intended Action (Route)
+7. User ID  
+8. Response Status and Info
+
+
