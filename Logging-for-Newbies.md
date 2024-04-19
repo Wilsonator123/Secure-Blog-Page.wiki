@@ -130,7 +130,7 @@ Sources we are interested in are:
 
 
 The information varies on each event type.  
-For HTTP Requests we want:  
+For `HTTP Requests` we want:  
 1. Timestamp
 2. Method used
 3. IP address 
@@ -139,4 +139,10 @@ For HTTP Requests we want:
 7. User ID  
 8. Response Status and Info
 
+For `Errors`:
+1. timestamp
+2. location
+3. severity 
+4. inputs 
+5. error message
 
