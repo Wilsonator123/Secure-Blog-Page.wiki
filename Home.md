@@ -12,3 +12,5 @@ Welcome to the DSS wiki!
 ## [📃 So you have a GitBash terminal now what?](https://github.com/Wilsonator123/DSS/wiki/So-you-have-a-GitBash-terminal-now-what%3F)
 
 ## [📝 Logging for newbies](https://github.com/Wilsonator123/DSS/wiki/Logging-for-Newbies)
+
+## [👨‍⚕️ API Validation](https://github.com/Wilsonator123/DSS/wiki/API-Validation)
